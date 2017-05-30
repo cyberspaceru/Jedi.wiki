@@ -62,4 +62,21 @@ At the end of a field of **the 'table_columns' object**, You can add only one fr
 * **:select:['option 1', 'option 2']** - then a field will be an HTML select and will have options which specified in the array after the tag.
 
 ### Code definition
-Code definition - 
+Code definition - is a text at the end of the pattern. It can include a lot of code patterns, each of its has a tag: **$code**. 
+
+And this tag has other tags:
+* **$declaration** - where you have to specify a name and a type of the code pattern;
+* **$pattern** - is a text your pattern.
+
+```
+$code 
+{
+	$declaration {name: 'name', type: 'type'}
+	$pattern 
+	{
+		TEXT_BETWEEN_THESE_BRACKETS
+	}
+}
+```
+
+#### Declaration tag
