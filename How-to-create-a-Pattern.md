@@ -1,4 +1,3 @@
-## Pattern
 Pattern - is a text file which represents a Page Object. The structure of the pattern: 
 
 
