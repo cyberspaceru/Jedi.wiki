@@ -104,11 +104,12 @@ For example, we have some code pattern:
 		
 	}
 ```
-, and have created variables:
+Have created variables:
 
 <p align="center"><img src ="https://github.com/cyberspaceru/Jedi/blob/master/wiki/imgs/fields_example.png"/></p>
 
-, then the result of our code pattern will be:
+Then the result of our code pattern will be:
+
 ```
 @PageTitle("NewTab")
 Search Input Text
