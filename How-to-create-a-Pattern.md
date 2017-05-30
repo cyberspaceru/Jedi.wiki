@@ -82,3 +82,30 @@ $code
 #### Pattern tag
 
 **$pattern** contains the pattern of your code or a text of another type of data representations(maybe a table?).
+Within the text of the pattern, You can use a javascript code with help **$eval(**js_code**)**.
+The pattern has two contexts:
+* Common context - where you can use the **static** object within a javascript code.
+* Section context - where you can use the **row** object within a javascript code. The common context includes the section context, but not vice versa.
+
+In order to create the section context, you have to write a text between #startsection and #endsection tags in your pattern.
+
+For example, we have some code pattern:
+```
+	$pattern 
+	{
+		@PageTitle("$eval(static['Page Title'])")
+		#startsection
+		$eval(row['Element Name'])
+		$eval(row['xpath'])
+
+		#endsection
+		
+	}
+```
+, and have created variables:
+
+<p align="center"><img src ="https://github.com/cyberspaceru/Jedi/blob/master/wiki/imgs/fields_example.png"/></p>
+
+, then the result of our code pattern will be:
+```
+```
