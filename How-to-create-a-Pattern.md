@@ -82,7 +82,9 @@ $code
 #### Pattern tag
 
 **$pattern** contains the pattern of your code or a text of another type of data representations(maybe a table?).
+
 Within the text of the pattern, You can use a javascript code with help **$eval(**js_code**)**.
+
 The pattern has two contexts:
 * Common context - where you can use the **static** object within a javascript code.
 * Section context - where you can use the **row** object within a javascript code. The common context includes the section context, but not vice versa.
