@@ -79,4 +79,6 @@ $code
 }
 ```
 
-#### Declaration tag
+#### Pattern tag
+
+**$pattern** contains the pattern of your code or a text of another type of data representations(maybe a table?).
