@@ -108,4 +108,13 @@ For example, we have some code pattern:
 
 , then the result of our code pattern will be:
 ```
+@PageTitle("NewTab")
+Search Input Text
+*//INPUT[@id = 'q']
+
+Images
+*//A[contains(text(), 'Images')]
+
+Gmail
+*//A[contains(text(), 'Gmail')]
 ```
