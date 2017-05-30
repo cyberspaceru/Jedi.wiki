@@ -46,8 +46,17 @@ $code
 }
 ```
 
-### Fields defenition
+### Fields definition
 Fields definition - is a text at the start of the pattern. It's including two objects: 
 
-	static_fields - a set of fields which is displaying in the popup and belongs to **the common context**.
-	table_columns -
+1. static_fields - a set of fields which is displaying in the popup and belongs to **the common context**.
+
+<p align="center"><img src ="https://github.com/cyberspaceru/Jedi/blob/master/wiki/imgs/popup.png"/></p>
+
+2. table_columns - fields of a variable which you have to fill in for any node of a web page and belongs to **the section context**.
+
+<p align="center"><img src ="https://github.com/cyberspaceru/Jedi/blob/master/wiki/imgs/variable_side_bar.png"/></p>
+
+At the end of a field of **the 'table_columns' object**, You can add only one from following tags:
+* :target: - then a field will be a targetable text input. In our example, 'Element Name' have this tag;
+* :select:['option 1', 'option 2'] - then a field will be an HTML select and will have options which specified in the array after the tag.
