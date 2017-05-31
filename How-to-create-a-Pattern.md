@@ -57,15 +57,15 @@ Fields definition - is a text at the start of the pattern. It's including two ob
 <p align="center"><img src ="https://github.com/cyberspaceru/Jedi/blob/master/wiki/imgs/variable_side_bar.png"/></p>
 
 At the end of a field of **the 'table_columns' object**, You can add only one from following tags:
-* **:target:** - then a field will be a targetable text input. In our example, 'Element Name' have this tag;
-* **:select:['option 1', 'option 2']** - then a field will be an HTML select and will have options which specified in the array after the tag.
+* **:target:** - then a field will be a targetable text input. In our example, 'Element Name' has this tag;
+* **:select:['option 1', 'option 2']** - then a field will be an HTML select and will have options which are specified in the array after the tag.
 
 ### Code definition
-Code definition - is a text at the end of the pattern. It can include a lot of code patterns, each of its has a tag: **$code**. 
+Code definition - is a text at the end of the pattern. It can include a lot of code patterns, each of them has a tag: **$code**. 
 
 And this tag has other tags:
 * **$declaration** - where you have to specify a name and a type of the code pattern;
-* **$pattern** - is a text your pattern.
+* **$pattern** - is a text of your pattern.
 
 ```
 $code 
