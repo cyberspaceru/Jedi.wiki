@@ -25,7 +25,7 @@ If You will have some errors then You will see an alert message.
 
 ## The list of approaches:
 ### Attribute
-Each attribute can become an approach. In this case, the query will contain, for example: **div[@id = 'some id']**
+Each attribute can become an approach. In this case, the query will contain an equal expression, for example: **div[@id = 'some id']**
 ```
 var idApp = new XApproach('id');
 ```
