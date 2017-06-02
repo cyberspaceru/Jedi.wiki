@@ -1,8 +1,8 @@
-**The Jedi QA** using approaches to create XPath queries. 
+**The Jedi QA** using approaches to creating XPath queries. 
 
-### What is an approache?
+### What is an approach?
 
-Each approach is **a javascript function** which return some value to improve a query. You can set a list of approaches in the 'Jedi QA' tab.
+Each approach is **a javascript function** which returns some value to improve a query. You can set a list of approaches in the 'Jedi QA' tab.
 
 In order to create new approach initialize new object:
 ```
@@ -25,7 +25,35 @@ If You will have some errors then You will see an alert message.
 
 ## The list of approaches:
 ### Attribute
-Each attribute can become an approach. In this case, the query will contain, for example: div[@id = 'some id']
+Each attribute can become an approach. In this case, the query will contain, for example: **div[@id = 'some id']**
 ```
 var idApp = new XApproach('id');
 ```
+
+### InnerText
+Creating an expression: **contains(text(), “inner text of the element”)**
+```
+var innerTextApp = new XApproach('innerText');
+```
+
+### Indexator
+Create an expression with an element index. If You want to use it with another approach, use *position*.
+
+Example: **div[1]**
+```
+var indexatorApp = new XApproach('indexator');
+```
+### Position
+Creating an expression with an element index.
+
+Example: **div[position() = 1]**
+```
+var positionApp = new XApproach('position');
+```
+
+### Ancestor
+Create an expression by the Ancestor axle.
+
+Arguments:
+1. approaches - an array of approaches is applying to create an expression for an axle.
+Example: **H2[ancestor::DIV[@id = 'post-40']]**
