@@ -52,10 +52,10 @@ var positionApp = new XApproach('position');
 ```
 
 ### Ancestor
-Create an expression by the Ancestor axis.
+Create a predicate expression by the Ancestor axis.
 
 Arguments:
-1. approaches - an array of approaches is applying to create an expression for an axis.
+1. approaches - an array of approaches is applying to create a predicate expression for an axis.
 
 Example: **H2[ancestor::DIV[@id = 'post-40']]**
 ```
@@ -64,10 +64,10 @@ var ancestorApp = new XApproach('ancestor', {approaches: approaches});
 ```
 
 ### FollowingSibling
-Create an expression by the Following-sibling axis.
+Create a predicate expression by the Following-sibling axis.
 
 Arguments:
-1. approaches - an array of approaches is applying to create an expression for an axis.
+1. approaches - an array of approaches is applying to create a predicate expression for an axis.
 
 Example: **H2[following-sibling::DIV[@id = 'post-40']]**
 ```
@@ -76,10 +76,10 @@ var followingSiblingApp = new XApproach('followingSibling', {approaches: approac
 ```
 
 ### Child
-Create an expression by the Child axis.
+Create a predicate expression by the Child axis.
 
 Arguments:
-1. approaches - an array of approaches is applying to create an expression for an axis.
+1. approaches - an array of approaches is applying to create a predicate expression for an axis.
 
 Example: **H2[child::DIV[@id = 'post-40']]**
 ```
