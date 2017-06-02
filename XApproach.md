@@ -56,6 +56,7 @@ Create an expression by the Ancestor axis.
 
 Arguments:
 1. approaches - an array of approaches is applying to create an expression for an axis.
+
 Example: **H2[ancestor::DIV[@id = 'post-40']]**
 ```
 var approaches = [idApp, valueApp];
@@ -67,6 +68,7 @@ Create an expression by the Following-sibling axis.
 
 Arguments:
 1. approaches - an array of approaches is applying to create an expression for an axis.
+
 Example: **H2[following-sibling::DIV[@id = 'post-40']]**
 ```
 var approaches = [idApp, valueApp];
@@ -78,6 +80,7 @@ Create an expression by the Child axis.
 
 Arguments:
 1. approaches - an array of approaches is applying to create an expression for an axis.
+
 Example: **H2[child::DIV[@id = 'post-40']]**
 ```
 var approaches = [idApp, valueApp];
